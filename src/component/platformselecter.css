@@ -1,0 +1,8 @@
+/* PlatformSelector.css */
+.platform-select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #000;
+  font-size: 16px;
+  min-width: 200px;
+}
